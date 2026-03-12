@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            
+             margin:0;
+            padding:20px;
+            font-family:arial,sans-serif;
+            background-color: aliceblue;
+            display:flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height:100vh;
+            
+        }
+        .container{
+            background-color: white;
+            width:100%;
+            max-width:800px;
+            display:flex;
+            flex-direction:column;
+        }
+        .header{
+            background-color: rgb(5, 5, 83);
+            color:white;
+            padding:10px;
+            text-align:center;
+
+
+        }
+        .header h1{
+            margin:0;
+            font-size:28px;
+        }
+        .header p{
+            margin:5px 0 0 0;
+            font-size:16px;
+        }
+        .content{
+            padding:30px;
+            display:flex;
+            flex-direction:column;
+        }
+        .section-title{
+            font-size:24px;
+            margin:0 0 25px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ddd;
+        }
+        .feedback-form {
+      text-align: left;
+        }
+     input{
+        width: 100%;
+        padding: 8px;
+        margin: 8px 0;
+      border-radius:4px;
+     }
+select{
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius:4px;
+}
+textarea{
+    width:100%;
+    padding:8px;
+    margin:8px 0;
+    border-radius:4px;
+
+
+}
+label{
+    font-weight: bold;
+}
+.button{
+  display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap:wrap;
+}
+.button-item{
+    flex:1;
+   
+}
+footer{
+text-align: center;
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+<div class="header">
+<h1>College Feedback System</h1>
+<p>KLH University Hyderabad</p>
+</div>
+    
+    <div class="content">
+        <h2 class="section-title">Feedback Form</h2>
+        <form class="feedback-form" action="#" method="post">
+           
+            <label for="name">Name</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name" ;><br><br>
+
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" placeholder="abc@gmail.com"><br><br>
+
+            <label for="department">Department</label><br>
+            <select id="department" name="department" >
+                <option value="">select</option>
+                <option value="ece">ECE</option>
+                <option value="mech">MECH</option>
+            </select><br><br>
+
+            <label for="rating"><b>Rating</b></label><br>
+            <select id="rating" name="rating">
+                <option value="">select</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select><br><br>
+
+            <label for="comments"><b>Comments</b></label><br>
+            <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Enter your comments here"></textarea><br><br>
+            <div class="button">
+            <input type="submit" value="submit" class="button-item" style="background-color:blue;color:white">
+            <input type="reset" value="Reset" class="button-item" >
+            </div>
+        </form>
+        <br>
+
+        <footer>
+            copy right<span style="color: rgb(36, 135, 168);"> 2026 KLH University Hyderabad |Feedback portal</span>
+        </footer>
+
+    </div>
+</div>
+</body>
+</html>

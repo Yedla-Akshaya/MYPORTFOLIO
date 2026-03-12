@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      padding: 20px;
+    }
+
+    h2 {
+      color: #2c3e50;
+    }
+
+    hr {
+      margin: 30px 0;
+    }
+    /*css transition  TEXT TRANSITION*/
+    .text-transition{
+        font-size:24px;
+        color:black;
+        display:inline-block;
+        transition:color 0.5s,letter-spacing 0.5s,transform 0.5s;
+    }
+    .text-transition:hover{
+        color:rgb(14, 208, 237);
+        letter-spacing:5px;
+        transform:scale(1.2);
+    }
+    .btn{
+        background-color: #3498db;
+        color: white;
+        border-radius: 5px;
+        padding: 12px 25px;
+        cursor: pointer;
+        width:fit-content;
+        transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+    .btn:hover{
+        background-color: #402b72;
+        transform:scale(1.1);
+    }
+.box{
+    width:100px;
+    height:100px;
+    background-color: #1ac9e7;
+    margin-top:15px;
+    transition-property: width,background-color;
+    transition-duration: 1.5s;
+
+}
+.box:hover{
+    width:150px;
+    background-color: #2710ad;
+}
+.circle{
+    width:50px;
+    height:50px;
+    background-color: #e74c3c;
+    border-radius:50%;
+    animation-name:bounce;
+    animation-duration:2s;
+    animation-iteration-count:infinite;
+    position:relative;
+    margin-top:20px;
+    animation-timing-function:ease-in-out;
+}
+@keyframes bounce{
+    0%{top:0;background-color:#e74c3c; }
+    50%{top:-30px;ground-color:#f39c12;}
+    100%{top:0;background-color:#e74c3c;}
+}
+.square{
+    width:50px;
+    height:50px;
+    background-color: #2ecc71;     
+    animation-name:movecolor;
+    animation-duration:3s;
+    animation-iteration-count:infinite;     
+    position:relative;
+}
+@keyframes movecolor{
+    0%{left:0;background-color:#2ecc71;}
+    25%{left:100px;background-color:#27ae60;}
+    50%{left:200px;round-color:#c3d2c9;}
+    75%{left:100px;background-color:#051f10;}
+    100%{left:0;background-color:#045024;}
+}
+.moving-text{
+    font-size:24px;
+    color:darkblue;
+    position:relative;
+    animation-name:movetext;
+    animation-duration:10s;
+    animation-iteration-count: infinite;
+    animation-timing-function:linear;
+
+}
+@keyframes movetext{
+from{left:0%}
+to{left:100%}
+}
+.boxanimate{
+    width:100px;
+    height:100px;
+    background-color: #9b59b6;
+    position:relative;
+    animation-name:movebox;
+    animation-duration:10s;
+    animation-iteration-count:infinite;
+    animation-timing-function:linear;
+    animation-direction: alternate;/* moves back and forth*/
+    animation-fill-mode:forwards;
+    animation-play-state:running;
+
+}
+
+.boxanimate:hover{
+    animation-play-state:paused;
+}
+@keyframes movebox{
+   /*rom{left:0;background-color:#9b59b6;}
+    to{left:200px;background-color:#131212;}*/
+    from{transform:translatex(0);}
+    to{transform:translatex(50px) ;}
+}   
+.boxtransform{
+    width:10%;
+    background-color:#e74c3c;
+    height:40px;
+    animation:move 2s infinite;
+    animation-direction:alternate;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+    
+  <h2>1. Text Transition Example</h2>
+  <p class="text-transition">Hover over this text</p>
+
+  <hr>
+
+  <h2>2. Transition Shorthand (Button)</h2>
+  <div class="btn">Hover Button</div>
+
+  <hr>
+
+  <h2>3. transition-property & transition-duration</h2>
+  <div class="box"></div>
+
+  <hr>
+
+  <h2>4. CSS Animation using @keyframes (Bounce)</h2>
+  <div class="circle"></div>
+
+  <hr>
+
+  <h2>5. CSS Animation using @keyframes (Move & Color)</h2>
+  <div class="square"></div>
+
+  <h2>6. Transition (shorthand) Example</h2>
+  <div class="button">Hover me!</div>
+  <hr>
+
+  <h2>7. Transition-property & Transition-duration Example</h2>
+  <div class="box"></div>
+  <hr>
+
+  <h2>8. Moving Text from left to right </h2>
+  <div class="moving-text"> Text moves from left to right</div>
+
+  <h2>CSS Animation Properties Demo</h2>
+  <p>Hover over the box to pause the animation.</p>
+  <div class="boxanimate">This</div>
+
+  <h2>CSS Animation Properties Demo</h2>
+  <p>Hover over the box to pause the animation.</p>
+  <div class="boxtransform">This</div>
+</body>
+</html>

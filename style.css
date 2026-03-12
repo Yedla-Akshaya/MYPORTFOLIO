@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+  
+header{
+    background-color:#7f5119;
+    display:flex;
+    border-radius: 30px;
+    height: 40px;
+    width:60%;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+}
+li{
+    display:inline;
+margin-right: 100px;
+
+}
+a{
+    text-decoration: none;
+    color:rgb(255, 255, 255);
+    font-size:15px;
+    
+    
+}
+
+.skill a{
+    color:black;
+}
+
+h1,h2{
+    text-align: center;
+    color:rgb(0, 0, 0);
+   font-size:20px ;
+   font-weight:bolder;
+   text-shadow:0 0 10px #7f5119;
+   
+
+}
+.box{
+  
+   width:300px;
+   height:300px;
+  background-color: #d2c4b2;
+  border-radius:30px;
+  padding: 20px;
+  backdrop-filter:blur(10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease;
+  
+}
+.box:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.circle{
+       width:250px;
+   height:250px;
+   border-radius: 50%;
+   background-image: url("me.png");
+    background-size: cover;
+    background-position: 50% 20%;/* shift the face upward inside the circle*/
+ 
+   
+  
+ 
+}
+
+.fade-in{
+    opacity:0;
+    transform:translateY(20px);
+    animation: fadeup 2s ease forwards;
+    
+}
+@keyframes fadeup{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+
+.container{
+    display:flex;
+    gap:30px;
+    align-items:center;
+padding:20px;
+justify-content: center;
+
+
+   
+}
+p{
+    color:#7f5119;
+    font-weight:bold;
+    font-size: 15px;
+    text-align: center;
+    
+}
+body{
+   background-image:url("brown1.png"),linear-gradient(135deg,white,#e6d3c3,#835b2a);
+   background-size: cover; 
+   background-position: center;
+   background-attachment: fixed;    
+}
+.skill{
+    
+     background-color: #FFFFFF;
+    padding: 15px 30px;
+    border-radius: 8px;
+    border-left: 5px solid #503a02;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    height:100px;
+    width:200px;
+}
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+   
+}
+b{
+    color:rgb(97, 113, 119);
+    font-size:50px;
+    font-weight:bold;
+    font-family:italic;
+}
+label{
+    color:rgb(0, 0, 0);
+    font-size:20px;
+   
+
+}
+legend{
+    color:rgb(89, 102, 107);
+    font-size:30px;
+    font-weight:bold;
+    
+}
+fieldset{
+    border: 2px solid #0a0a0a;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    width:50%;
+    margin:auto;
+
+}
+.projects-list{
+    color:rgb(0, 0, 0);
+    font-weight:bold;
+    font-size: 30px;
+    text-align:center;
+   
+
+}
+footer{
+    background-color: #7f5119;
+   
+}
+footer p{
+    color:white;
+   
+}
+   
+
+
+
+

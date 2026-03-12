@@ -1,0 +1,50 @@
+
+#header{
+    background-image: url("images.png");
+    text-align: center;
+    padding: 0px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0px;
+ 
+}
+
+    .overley{
+        background-color: rgba(225,225,225,0.6);
+        color:blue;
+        padding:0px;
+        margin:0px;
+        text-align: center;
+
+    }
+    .section{
+        background-color: white;
+        padding: 20px;
+        margin-bottom: 35px;
+        border-radius: 6px;
+        
+    }
+    .content{
+        border: 2px violet solid;
+        margin:5px;
+        padding:10px;
+        overflow: auto;
+    }
+    .left{
+        float:left;
+        width:30%;
+    }
+    .right{
+        float:right;
+        width:30%;
+        padding-right: 0px;
+        margin-right: 0px;
+    }
+    p.box{
+        margin-right:0px;
+        padding-right:0px;
+    }
+
+
+

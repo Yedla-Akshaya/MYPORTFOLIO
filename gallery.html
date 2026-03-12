@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gallery Store</title>
+<link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+     <header> 
+        <nav> 
+            <ul>
+                <li><a href="paint.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact2.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<h2 class="title">Gallery Store</h2>
+
+<div class="slider">
+
+<button class="prev">❮</button>
+
+<div class="slider-container">
+
+<div class="slides">
+
+<div class="card">
+<img src="https://picsum.photos/300?1">
+<h3>Wall Art</h3>
+<p class="price">$120</p>
+<button onclick="addToCart('Wall Art',120)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300?2">
+<h3>Modern Lamp</h3>
+<p class="price">$90</p>
+<button onclick="addToCart('Modern Lamp',90)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300?3">
+<h3>Wood Chair</h3>
+<p class="price">$180</p>
+<button onclick="addToCart('Wood Chair',180)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300?4">
+<h3>Minimal Clock</h3>
+<p class="price">$70</p>
+<button onclick="addToCart('Minimal Clock',70)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300?5">
+<h3>Plant Pot</h3>
+<p class="price">$40</p>
+<button onclick="addToCart('Plant Pot',40)">Add to Cart</button>
+</div>
+
+</div>
+
+</div>
+
+<button class="next">❯</button>
+
+</div>
+
+<br>
+
+<a href="cart.html" class="cartBtn"><button>View Cart</button></a>
+
+<script src="script.js"></script>
+
+</body>
+</html>

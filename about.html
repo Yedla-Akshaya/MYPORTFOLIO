@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+        body{
+   background-image: linear-gradient(135deg,rgb(0, 0, 0,0.8),rgb(0, 0, 0,0.8)),url("eyes2.png");
+   background-size: cover; 
+   background-position: center;
+   background-attachment: fixed;  
+   
+  
+  }
+  .fade-in{
+    opacity:0;
+    transform:translateY(20px);
+    animation: fadeup 4s ease forwards;
+    
+}
+@keyframes fadeup{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.fadee-in{
+    opacity:0;
+    transform:translateY(20px);
+    animation: fadeup 1s ease forwards;
+    
+}
+@keyframes fadeeup{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+ 
+
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+header{
+   
+    display:flex;
+    border-radius: 30px;
+    height: 60px;
+  justify-content: center;
+}
+li{
+    display:inline;
+margin-right: 50px;
+
+}
+a{
+    text-decoration: none;
+    color:rgb(255, 255, 255);
+    font-size:15px;}
+   
+   h2{
+    color:white;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 50px;
+   }
+   p{
+    color:white;
+    font-size:15px;
+    margin:auto;
+
+   }
+   div{
+    width:50%;
+    text-align:center;
+   margin:auto;
+    
+   }
+  footer {
+    text-align: center;
+    padding: 15px;
+   margin-top: 80px;
+    color: white;
+    
+}
+
+  
+</style>
+</head>
+<body>
+<header> 
+        <nav> 
+            <ul>
+                <li><a href="paint.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact2.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+  
+
+   <h2 class="fadee-in">WE CAPTURE MOMENTS</h2>
+   <br>
+   <div class="fade-in">
+   <p>This Gallery is a contemporary art space dedicated to championing emerging and mid-career artists. Founded in 2020 , we curate exhibitions that bridge the gap between traditional techniques and modern perspectives. Our mission is to foster meaningful connections between collectors and creators through accessible, high-impact storytelling</p>
+   
+   </div>
+   <br>
+  
+    <footer>
+        <p>© 2026 Divine Art Gallery | All Rights Reserved</p>
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Contact Us | Gallery</title>
+
+<style>
+
+body{
+font-family:Arial, sans-serif;
+margin:0;
+background:#0f172a;
+color:white;
+}
+
+
+
+/* Container */
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+align-items:flex-start;
+padding:50px;
+gap:40px;
+}
+
+/* Contact Info */
+
+.info{
+width:350px;
+background:#1e293b;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+.info h2{
+margin-bottom:20px;
+}
+
+.info p{
+margin:10px 0;
+}
+
+/* Form */
+
+.form-box{
+width:400px;
+background:#1e293b;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.4);
+margin:auto;
+}
+
+.form-box h2{
+margin-bottom:20px;
+}
+
+input, textarea{
+
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:6px;
+outline:none;
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+button{
+
+background:#3b82f6;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+button:hover{
+background:#2563eb;
+}
+
+/* Social Icons */
+
+.social{
+margin-top:20px;
+}
+
+.social a{
+color:white;
+margin-right:10px;
+font-size:20px;
+text-decoration:none;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+
+/* Responsive */
+
+@media(max-width:800px){
+
+.container{
+flex-direction:column;
+align-items:center;
+}
+
+}
+header{
+   
+    display:flex;
+    border-radius: 30px;
+    height: 60px;
+  justify-content: center;
+}
+li{
+    display:inline;
+margin-right: 50px;
+
+}
+a{
+    text-decoration: none;
+    color:rgb(255, 255, 255);
+    font-size:15px;}
+
+</style>
+
+</head>
+
+<body>
+
+ <header> 
+        <nav> 
+            <ul>
+                <li><a href="paint.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact2.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+<div class="form-box">
+
+<h2>Send Message</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<input type="text" placeholder="Subject">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Gallery Website | All Rights Reserved
+
+</footer>
+
+</body>
+</html>
